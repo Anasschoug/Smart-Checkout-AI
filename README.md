@@ -52,3 +52,5 @@ Prochaines étapes
 Entraîner le modèle sur des produits alimentaires marocains
 Ajouter la détection en direct par caméra
 Améliorer le suivi des objets
+=======
+# Smart-Checkout-AI
