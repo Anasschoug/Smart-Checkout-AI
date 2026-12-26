@@ -1,0 +1,18 @@
+project_name: smart-checkout-ai
+dataset:
+  train_images: data/mini_projet_CV/images
+  train_annotations: data/mini_projet_CV/mini_coco.json
+model:
+  architecture: fasterrcnn_resnet50_fpn
+  pretrained: true
+  num_classes: 91
+training:
+  device: auto
+  score_threshold: 0.25
+  epochs: 5
+  batch_size: 2
+  learning_rate: 0.0005
+  momentum: 0.9
+  weight_decay: 0.0005
+  num_workers: 0
+  checkpoint_path: checkpoints/fasterrcnn_coco_baseline.pth

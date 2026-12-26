@@ -1,0 +1,30 @@
+class_name,product_name,unit_price_mad
+banana,Banane,2.50
+apple,Pomme,3.60
+bowl,Bol (catégorie COCO - exemple),10.00
+bottle,Bouteille (prix exemple),5.00
+cup,Tasse (prix exemple),8.00
+orange,Orange (prix exemple),2.00
+sandwich,Sandwich (prix exemple),18.00
+carrot,Carotte (prix exemple),1.50
+broccoli,Brocoli (prix exemple),4.00
+milk,Lait,7.00
+bread,Pain,1.50
+yogurt,Yaourt,2.50
+eggs,Œufs (6),9.00
+cheese,Fromage,18.00
+butter,Beurre,14.00
+water,Eau 1.5 L,6.00
+juice,Jus,12.00
+soda,Soda,7.00
+rice,Riz 1 kg,18.00
+pasta,Pâtes,8.00
+flour,Farine 1 kg,7.00
+sugar,Sucre 1 kg,9.00
+oil,Huile 1 L,22.00
+tea,Thé,16.00
+coffee,Café,30.00
+tomato,Tomate (1 kg),8.00
+potato,Pomme de terre (1 kg),7.00
+onion,Oignon (1 kg),6.00
+chocolate,Chocolat,12.00
